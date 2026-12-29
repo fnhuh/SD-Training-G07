@@ -16,3 +16,4 @@
 {"t":"2026-12-29T12:07:08.752Z","iter":1,"who":"system","kind":"verify","cmd":"mutation delete copy status update / initial status=borrowed","result":"red","h":"1c177eb3bd0d652b"}
 {"t":"2026-12-29T12:07:08.754Z","iter":1,"who":"system","kind":"verify","cmd":"pnpm test restored","result":"green","h":"22952b7a95390dc1"}
 {"t":"2026-12-29T12:07:08.756Z","iter":1,"who":"system","kind":"verify","cmd":"node tools/ac-coverage.mjs --iter 1 && node tools/spot-check.mjs --iter 1","result":"green","h":"0b9e559cb6d2ad10"}
+{"t":"2026-12-29T12:09:35.606Z","iter":1,"who":"system","kind":"verify","cmd":"ac-coverage --iter 1","result":"green","waived":0,"h":"b97b96cdc73bd0e7"}
